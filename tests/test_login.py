@@ -1,6 +1,8 @@
+import pytest
 from playwright.sync_api import expect
 from test_data.login_data import username,password
 
+@pytest.mark.smoke
 def test_valid_login(login_page):
     login_page.enter_username(username)
     login_page.enter_password(password)
